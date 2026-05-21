@@ -5,3 +5,5 @@ target/
 *.class
 .idea
 settings.json
+frontend/dist
+frontend/node_modules
